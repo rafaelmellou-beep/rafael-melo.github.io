@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+#matrix-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  opacity: 0.08; /* 🔥 isso mantém profissional */
+}
+
+body {
+  background: #000;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+
+  border-radius: 50%;
+  object-fit: cover;
+
+  display: block;
+  margin: 0 auto 16px;
+
+  border: 2px solid #1f2937;
+}
+
+
+h1 {
+  font-size: 1.6rem;
+}
+
+.subtitle {
+  color: #9ca3af;
+  margin-bottom: 24px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.links a {
+  background: linear-gradient(145deg, #0f172a, #020617);
+  padding: 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: white;
+  border: 1px solid #1f2937;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.links a:hover {
+  transform: translateY(-3px);
+  background: #020617;
+}
+
+footer {
+  margin-top: 28px;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
